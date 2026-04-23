@@ -1,0 +1,6 @@
+{
+  "id": "header-charge-only-invoice",
+  "name": "Invoice with Charges at Header Only",
+  "description": "Produces a BOD with multiple Charge elements at header level only. Removes any InvoiceCharge elements from lines. Ensures at least 2 Charge elements at header.",
+  "modifications": []
+}

@@ -1,0 +1,6 @@
+{
+  "id": "multi-tax-header-invoice",
+  "name": "Invoice with Multiple Taxes at Header",
+  "description": "Produces a BOD with multiple Tax elements at the InvoiceHeader level. Ensures at least 2 Tax elements at header level.",
+  "modifications": []
+}

@@ -1,0 +1,12 @@
+{
+  "id": "multi-line-invoice",
+  "name": "Invoice with more than 10 lines",
+  "description": "Produces a BOD with 11 invoice line items",
+  "modifications": [
+    {
+      "xpath": "Invoice/InvoiceLine",
+      "action": "multiply",
+      "count": 11
+    }
+  ]
+}

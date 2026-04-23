@@ -1,0 +1,11 @@
+{
+  "countryCode": "IN",
+  "countryName": "India",
+  "currency": "INR",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "IN",
+    "dateFormat": "DD/MM/YYYY",
+    "taxMode": "india"
+  }
+}

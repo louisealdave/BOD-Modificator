@@ -1,0 +1,12 @@
+{
+  "countryCode": "NL",
+  "countryName": "Netherlands",
+  "currency": "EUR",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "NL",
+    "dateFormat": "DD-MM-YYYY",
+    "taxRate": "21",
+    "taxMode": "peppol"
+  }
+}

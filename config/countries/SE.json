@@ -1,0 +1,12 @@
+{
+  "countryCode": "SE",
+  "countryName": "Sweden",
+  "currency": "SEK",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "SE",
+    "dateFormat": "YYYY-MM-DD",
+    "taxRate": "25",
+    "taxMode": "peppol"
+  }
+}

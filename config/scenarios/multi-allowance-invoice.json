@@ -1,0 +1,6 @@
+{
+  "id": "multi-allowance-invoice",
+  "name": "Invoice with Multiple Allowances",
+  "description": "Produces a BOD with multiple allowances at line level and header level. Ensures at least 2 Allowance elements at header level.",
+  "modifications": []
+}

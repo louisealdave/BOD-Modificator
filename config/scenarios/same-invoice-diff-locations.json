@@ -1,0 +1,6 @@
+{
+  "id": "same-invoice-diff-locations",
+  "name": "Same Invoice Number - Different Locations",
+  "description": "Generates two identical BODs from one upload, each with a different Location value. DisplayID is preserved from the original.",
+  "modifications": []
+}

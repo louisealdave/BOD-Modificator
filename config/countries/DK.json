@@ -1,0 +1,12 @@
+{
+  "countryCode": "DK",
+  "countryName": "Denmark",
+  "currency": "DKK",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "DK",
+    "dateFormat": "DD-MM-YYYY",
+    "taxRate": "25",
+    "taxMode": "peppol"
+  }
+}

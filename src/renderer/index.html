@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'" />
+  <title>BOD Modificator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>BOD Modificator</h1>
+
+    <div class="controls">
+      <div class="field">
+        <label for="erp-select">ERP</label>
+        <select id="erp-select">
+          <option value="">-- Select ERP --</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="scenario-select">Scenario</label>
+        <select id="scenario-select">
+          <option value="">-- Select Scenario --</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="country-select">Country</label>
+        <select id="country-select">
+          <option value="">-- Select Country --</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="accounting-entity-input">Accounting Entity</label>
+        <input type="text" id="accounting-entity-input" maxlength="20" placeholder="Enter Accounting Entity" />
+      </div>
+
+      <div class="field">
+        <label for="base-bod-file">Base BOD File</label>
+        <div id="upload-hint" class="hint">Select ERP and Country first</div>
+        <button id="browse-bod-btn" disabled>Browse...</button>
+        <span id="selected-file-name" class="file-name">No file selected</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="modify-btn" disabled>Modify</button>
+      <button id="download-btn" disabled>Download</button>
+    </div>
+
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

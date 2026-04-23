@@ -1,0 +1,12 @@
+{
+  "countryCode": "SG",
+  "countryName": "Singapore",
+  "currency": "SGD",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "SG",
+    "dateFormat": "DD/MM/YYYY",
+    "taxRate": "9",
+    "taxMode": "peppol"
+  }
+}

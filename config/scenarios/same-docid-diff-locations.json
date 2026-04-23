@@ -1,0 +1,6 @@
+{
+  "id": "same-docid-diff-locations",
+  "name": "Same Document ID - Different Locations",
+  "description": "Generates two identical BODs from one upload, each with a different Location value. DocumentID, BODID, and DisplayID are preserved from the original.",
+  "modifications": []
+}

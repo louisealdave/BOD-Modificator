@@ -1,0 +1,12 @@
+{
+  "countryCode": "BE",
+  "countryName": "Belgium",
+  "currency": "EUR",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "BE",
+    "dateFormat": "DD/MM/YYYY",
+    "taxRate": "21",
+    "taxMode": "peppol"
+  }
+}

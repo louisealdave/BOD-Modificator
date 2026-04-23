@@ -1,0 +1,12 @@
+{
+  "id": "single-line-invoice",
+  "name": "Invoice with single line",
+  "description": "Produces a BOD with exactly one invoice line item",
+  "modifications": [
+    {
+      "xpath": "Invoice/InvoiceLine",
+      "action": "set",
+      "value": "1"
+    }
+  ]
+}

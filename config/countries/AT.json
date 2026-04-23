@@ -1,0 +1,12 @@
+{
+  "countryCode": "AT",
+  "countryName": "Austria",
+  "currency": "EUR",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "AT",
+    "dateFormat": "DD.MM.YYYY",
+    "taxRate": "20",
+    "taxMode": "peppol"
+  }
+}

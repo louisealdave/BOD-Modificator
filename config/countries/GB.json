@@ -1,0 +1,12 @@
+{
+  "countryCode": "GB",
+  "countryName": "United Kingdom",
+  "currency": "GBP",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "GB",
+    "dateFormat": "DD/MM/YYYY",
+    "taxRate": "20",
+    "taxMode": "peppol"
+  }
+}

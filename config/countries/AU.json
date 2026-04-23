@@ -1,0 +1,12 @@
+{
+  "countryCode": "AU",
+  "countryName": "Australia",
+  "currency": "AUD",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "AU",
+    "dateFormat": "DD/MM/YYYY",
+    "taxRate": "10",
+    "taxMode": "peppol"
+  }
+}

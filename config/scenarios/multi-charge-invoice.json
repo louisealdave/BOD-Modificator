@@ -1,0 +1,6 @@
+{
+  "id": "multi-charge-invoice",
+  "name": "Invoice with Multiple Charges",
+  "description": "Produces a BOD with multiple charges at line level and header level. Ensures at least 2 InvoiceCharge elements per line and at least 2 Charge elements at header level.",
+  "modifications": []
+}

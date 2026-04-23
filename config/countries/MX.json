@@ -1,0 +1,12 @@
+{
+  "countryCode": "MX",
+  "countryName": "Mexico",
+  "currency": "MXN",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "MX",
+    "dateFormat": "DD/MM/YYYY",
+    "taxRate": "16",
+    "taxMode": "mexico"
+  }
+}
