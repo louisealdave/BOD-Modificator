@@ -1,0 +1,12 @@
+{
+  "countryCode": "HU",
+  "countryName": "Hungary",
+  "currency": "HUF",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "HU",
+    "dateFormat": "YYYY.MM.DD",
+    "taxRate": "27",
+    "taxMode": "peppol"
+  }
+}

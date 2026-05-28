@@ -1,0 +1,12 @@
+{
+  "countryCode": "NO",
+  "countryName": "Norway",
+  "currency": "NOK",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "NO",
+    "dateFormat": "DD.MM.YYYY",
+    "taxRate": "25",
+    "taxMode": "peppol"
+  }
+}

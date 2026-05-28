@@ -1,0 +1,12 @@
+{
+  "countryCode": "HR",
+  "countryName": "Croatia",
+  "currency": "EUR",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "HR",
+    "dateFormat": "DD.MM.YYYY",
+    "taxRate": "25",
+    "taxMode": "peppol"
+  }
+}

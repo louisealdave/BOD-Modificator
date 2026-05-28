@@ -1,0 +1,12 @@
+{
+  "countryCode": "NZ",
+  "countryName": "New Zealand",
+  "currency": "NZD",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "NZ",
+    "dateFormat": "DD/MM/YYYY",
+    "taxRate": "15",
+    "taxMode": "peppol"
+  }
+}

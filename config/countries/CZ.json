@@ -1,0 +1,12 @@
+{
+  "countryCode": "CZ",
+  "countryName": "Czech Republic",
+  "currency": "CZK",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "CZ",
+    "dateFormat": "DD.MM.YYYY",
+    "taxRate": "21",
+    "taxMode": "peppol"
+  }
+}

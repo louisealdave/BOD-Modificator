@@ -1,0 +1,12 @@
+{
+  "countryCode": "JP",
+  "countryName": "Japan",
+  "currency": "JPY",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "JP",
+    "dateFormat": "YYYY/MM/DD",
+    "taxRate": "10",
+    "taxMode": "peppol"
+  }
+}

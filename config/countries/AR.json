@@ -1,0 +1,12 @@
+{
+  "countryCode": "AR",
+  "countryName": "Argentina",
+  "currency": "ARS",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "AR",
+    "dateFormat": "DD/MM/YYYY",
+    "taxRate": "21",
+    "taxMode": "peppol"
+  }
+}

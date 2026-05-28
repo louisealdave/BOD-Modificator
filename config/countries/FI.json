@@ -1,0 +1,12 @@
+{
+  "countryCode": "FI",
+  "countryName": "Finland",
+  "currency": "EUR",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "FI",
+    "dateFormat": "DD.MM.YYYY",
+    "taxRate": "25.5",
+    "taxMode": "peppol"
+  }
+}

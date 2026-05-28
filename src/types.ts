@@ -1,5 +1,5 @@
 /**
- * Core type definitions for the BOD Modificator.
+ * Core type definitions for the BOD Test Data Generator.
  */
 
 /** Parsed BOD represented as a JS object from fast-xml-parser. */

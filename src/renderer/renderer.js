@@ -87,7 +87,8 @@ async function loadDropdowns() {
     ]);
     populateDropdown(erpSelect, erps.map((e) => ({ value: e.id, label: e.name })), "-- Select ERP --");
     populateDropdown(scenarioSelect, scenarios.map((s) => ({ value: s.id, label: s.name })), "-- Select Scenario --");
-    populateDropdown(countrySelect, countries.map((c) => ({ value: c.countryCode, label: c.countryName })), "-- Select Country --");
+    const sortedCountries = [...countries].sort((a, b) => a.countryName.localeCompare(b.countryName));
+    populateDropdown(countrySelect, sortedCountries.map((c) => ({ value: c.countryCode, label: c.countryName })), "-- Select Country --");
   } catch (err) {
     showStatus("Failed to load configuration: " + err.message, "error");
   }

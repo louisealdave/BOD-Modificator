@@ -1,0 +1,12 @@
+{
+  "countryCode": "CY",
+  "countryName": "Cyprus",
+  "currency": "EUR",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "CY",
+    "dateFormat": "DD/MM/YYYY",
+    "taxRate": "19",
+    "taxMode": "peppol"
+  }
+}

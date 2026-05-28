@@ -1,0 +1,12 @@
+{
+  "countryCode": "PT",
+  "countryName": "Portugal",
+  "currency": "EUR",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "PT",
+    "dateFormat": "DD/MM/YYYY",
+    "taxRate": "23",
+    "taxMode": "peppol"
+  }
+}

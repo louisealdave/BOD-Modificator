@@ -1,0 +1,12 @@
+{
+  "countryCode": "FR",
+  "countryName": "France",
+  "currency": "EUR",
+  "nameFields": {},
+  "additionalFields": {
+    "taxIdPrefix": "FR",
+    "dateFormat": "DD/MM/YYYY",
+    "taxRate": "20",
+    "taxMode": "peppol"
+  }
+}
